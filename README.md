@@ -19,8 +19,7 @@ git clone https://github.com/satyambro03/realtime-streaming-website.git
 # Navigate
 cd realtime-streaming-website
 
-link (agar website deploy ki hai, e.g., Vercel/Netlify/Heroku).
-
+link https://satyambro03.github.io/Realtime-Streaming-website/
 markdown
 # Realtime Streaming Website
 
